@@ -1,0 +1,14 @@
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.exe
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.deps.json
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.runtimeconfig.json
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.dll
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\bin\Debug\net8.0\ConsoleApp2.pdb
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.GeneratedMSBuildEditorConfig.editorconfig
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.AssemblyInfoInputs.cache
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.AssemblyInfo.cs
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.csproj.CoreCompileInputs.cache
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.dll
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\refint\ConsoleApp2.dll
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.pdb
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\ConsoleApp2.genruntimeconfig.cache
+J:\JAYANENDRA GUPTA\PROJECTSss\SanyogExport\ConsoleApp2\obj\Debug\net8.0\ref\ConsoleApp2.dll
